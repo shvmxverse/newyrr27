@@ -44,7 +44,7 @@ h1 .serif{font-family:"Instrument Serif";font-style:italic;font-weight:400;text-
 .btn:hover{transform:translate(-2px,-3px) rotate(-.5deg);box-shadow:10px 12px 0 var(--ink)}
 .btn.secondary{background:#fff;color:var(--ink)}.btn.dark{background:var(--ink);color:var(--paper)}
 .count{display:grid;grid-template-columns:repeat(4,1fr);border-left:2px solid var(--ink)}
-.cd{padding:18px 8px;border-right:2px solid var(--ink);border-block:2px solid var(--ink);text-align:center;background:#fff;transition:.3s}.cd:hover{background:var(--ink);color:var(--paper);transform:translateY(-7px) rotate(-1deg)}
+.cd{padding:18px 8px;border-right:2px solid var(--ink);border-block:2px solid var(--ink);text-align:center;background:#fff;color:var(--ink);transition:.3s}.cd:hover{background:var(--ink);color:var(--paper);transform:translateY(-7px) rotate(-1deg)}
 .cd b{display:block;font-family:Archivo;font-weight:900;font-style:italic;font-size:clamp(30px,4.5vw,54px);line-height:1}.cd span{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .badge{display:inline-grid;place-items:center;width:142px;height:142px;border:2px solid var(--ink);border-radius:50%;font-weight:700;text-align:center;line-height:1.15;transform:rotate(9deg);transition:.4s;background:var(--pink);cursor:pointer;margin-top:24px}
 .badge:hover{transform:rotate(-9deg) scale(1.09)}
@@ -115,7 +115,7 @@ footer{border-top:2px solid var(--ink);padding:28px clamp(18px,4vw,54px);display
 .nextWish{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:2px solid var(--ink);padding:42px 0 72px;cursor:pointer}
 .nextWish small{font-weight:700;letter-spacing:.16em;text-transform:uppercase}.nextWish h3{font-family:Archivo;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(42px,8vw,104px);line-height:.85;letter-spacing:-.055em;transition:.3s}.nextWish:hover h3{color:var(--red);transform:translateX(12px)}
 /* interactive pieces */
-.miniPostcard{position:relative;width:min(880px,100%);min-height:500px;background:#fffdf6;border:2px solid var(--ink);box-shadow:16px 20px 0 var(--ink);transform:rotate(-1.4deg);transition:.5s;overflow:hidden}
+.miniPostcard{position:relative;width:min(880px,100%);min-height:500px;background:#fffdf6;color:var(--ink);border:2px solid var(--ink);box-shadow:16px 20px 0 var(--ink);transform:rotate(-1.4deg);transition:.5s;overflow:hidden}
 .miniPostcard:hover{transform:rotate(0) translateY(-8px)}
 .miniPostcard:before{content:"";position:absolute;inset:17px;border:1px dashed #15131066;pointer-events:none}
 .miniGrid{display:grid;grid-template-columns:1.05fr .95fr;min-height:500px}.miniLeft{padding:clamp(30px,5vw,56px);border-right:2px dashed #15131077}
@@ -137,24 +137,24 @@ footer{border-top:2px solid var(--ink);padding:28px clamp(18px,4vw,54px);display
 .seal{position:absolute;left:50%;top:63%;z-index:8;transform:translate(-50%,-50%);width:92px;height:92px;border:3px solid var(--yellow);border-radius:50%;background:radial-gradient(circle at 35% 26%,#ffb3c1,#e11d48 48%,#7f1230);font-size:38px;cursor:pointer;box-shadow:0 16px 36px rgba(0,0,0,.35);transition:.5s}
 .envelope.open .flap{transform:rotateX(178deg);z-index:1}.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.3)}
 .envelope.open .envLetter{transform:translateY(-52%) scale(1.04) rotate(-1deg);z-index:9}
-.paperLetter{width:min(680px,100%);padding:clamp(32px,6vw,58px);background:linear-gradient(160deg,#fffaf0,#f8ead0);border:2px solid var(--ink);box-shadow:14px 18px 0 var(--ink);transform:rotate(-1deg)}
+.paperLetter{width:min(680px,100%);padding:clamp(32px,6vw,58px);background:linear-gradient(160deg,#fffaf0,#f8ead0);color:var(--ink);border:2px solid var(--ink);box-shadow:14px 18px 0 var(--ink);transform:rotate(-1deg)}
 .paperLetter h3{font-family:Caveat,cursive;font-size:clamp(48px,8vw,72px);color:#7a3b4f;line-height:1}
 .paperLetter p{font-family:Caveat,cursive;font-size:clamp(29px,4.6vw,42px);line-height:1.38;color:#654231;margin-top:18px;white-space:pre-wrap}
 .scratch{position:relative;width:min(760px,100%);height:430px;border:2px solid var(--ink);overflow:hidden;background:radial-gradient(circle at 20% 20%,var(--pink),transparent 45%),linear-gradient(135deg,var(--blue),#831843);display:grid;place-items:center;text-align:center;padding:34px;box-shadow:14px 18px 0 var(--ink)}
 .scratchText{font-family:"Instrument Serif";font-style:italic;font-size:clamp(34px,6vw,62px);line-height:1.12;color:#fff}
-#scratchCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#scratchCanvas,#previewScratchCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
 .constellation{position:relative;width:min(820px,100%);height:520px;border:2px solid var(--ink);background:radial-gradient(circle at 50% 42%,#4c1d95,#120a22 68%);overflow:hidden;box-shadow:14px 18px 0 var(--ink)}
 .constellation svg{position:absolute;inset:0;width:100%;height:100%}.constellation line{stroke:rgba(255,217,138,.5);stroke-width:1.5;stroke-dasharray:5 7}
 .memoryStar{position:absolute;z-index:2;width:60px;height:60px;border:2px solid var(--yellow);border-radius:50%;background:radial-gradient(circle,#fff7d6,#f59e0b 60%,#b45309);font-size:26px;cursor:pointer;box-shadow:0 0 34px rgba(255,190,80,.6);transition:.3s}
 .memoryStar:hover{transform:scale(1.15)}.memoryStar.lit{background:radial-gradient(circle,#fff,#ff6b9d 60%,#be185d)}
 .memoryText{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);width:min(560px,88%);padding:17px 20px;border:2px solid var(--yellow);background:rgba(18,8,35,.78);font-family:Caveat,cursive;font-size:31px;line-height:1.2;color:#ffe9b0;text-align:center}
 .polaroids{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
-.polaroid{width:min(250px,72vw);padding:16px 16px 22px;background:#fff;border:2px solid var(--ink);box-shadow:10px 13px 0 var(--ink);cursor:pointer;transition:.45s}
+.polaroid{width:min(250px,72vw);padding:16px 16px 22px;background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:10px 13px 0 var(--ink);cursor:pointer;transition:.45s}
 .polaroid:nth-child(odd){transform:rotate(-4deg)}.polaroid:nth-child(even){transform:rotate(3deg)}
 .polaroid:hover{transform:translateY(-12px) rotate(0) scale(1.04)}
 .polaroid .photo{height:245px;display:grid;place-items:center;font-size:96px;border:2px solid var(--ink)}
 .polaroid p{font-family:Caveat,cursive;font-size:29px;line-height:1.15;margin-top:16px;text-align:center}
-.ticket{width:min(860px,100%);border:2px solid var(--ink);background:#fff;box-shadow:14px 18px 0 var(--ink);display:grid;grid-template-columns:1fr 230px;overflow:hidden;transform:rotate(-1deg)}
+.ticket{width:min(860px,100%);border:2px solid var(--ink);background:#fff;color:var(--ink);box-shadow:14px 18px 0 var(--ink);display:grid;grid-template-columns:1fr 230px;overflow:hidden;transform:rotate(-1deg)}
 .ticketMain{padding:clamp(30px,5vw,54px)}.ticketMain h3{font-family:Archivo;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(44px,7vw,82px);line-height:.85;letter-spacing:-.05em}
 .ticketStub{border-left:2px dashed var(--ink);background:var(--yellow);display:grid;place-items:center;text-align:center;padding:28px;font-family:Archivo;font-weight:900;font-style:italic;font-size:34px;line-height:1}
 .orb{width:230px;height:230px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:92px;background:radial-gradient(circle at 35% 28%,#fff8d6,#f3c96f 40%,#ff6b9d 76%);box-shadow:14px 18px 0 var(--ink);cursor:pointer;animation:floaty 4s ease-in-out infinite}
@@ -194,7 +194,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--red)}
 .previewCard p{font-family:Caveat,cursive;font-size:clamp(28px,4vw,40px);line-height:1.35;margin-top:20px}
 .previewEmoji{font-size:clamp(88px,14vw,150px);filter:drop-shadow(12px 14px 0 rgba(21,19,16,.18));animation:floaty 3.5s ease-in-out infinite}
 .previewTitle{font-family:Archivo;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(52px,10vw,118px);line-height:.82;letter-spacing:-.06em;margin-top:22px}
-.previewMsg{font-family:Caveat,cursive;font-size:clamp(29px,4.4vw,42px);line-height:1.35;max-width:720px;margin-top:22px}
+.previewMsg{font-family:Caveat,cursive;font-size:clamp(29px,4.4vw,42px);line-height:1.35;width:100%;max-width:720px;margin:22px auto 0;padding:0 8px;overflow-wrap:break-word}
 @media(max-width:900px){.previewHead{display:block}.previewStage{min-height:520px;padding:22px 16px}}
 /* receiver intro */
 #receiverIntro{position:fixed;inset:0;z-index:95;display:none;place-items:center;padding:22px;background:radial-gradient(90% 70% at 15% 0%,#4c1d95aa,transparent 60%),radial-gradient(80% 65% at 90% 8%,#be185d99,transparent 58%),linear-gradient(160deg,#0d0618,#1b0b31 52%,#2b0f2c);color:#fff7e8;text-align:center;overflow-y:auto}
@@ -269,6 +269,12 @@ input,textarea,select{font-size:16px}textarea{font-size:27px}.formatChip{padding
 .topbar{z-index:80}
 }
 
+
+@media(max-width:900px){
+.ticket{transform:none;box-shadow:8px 10px 0 var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.ticketMain h3{letter-spacing:-.035em}
+}
+
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -303,7 +309,7 @@ input,textarea,select{font-size:16px}textarea{font-size:27px}.formatChip{padding
 <div class="heroShape parallax" data-speed="18" style="width:230px;height:230px;border-radius:50%;right:-70px;top:110px;background:var(--yellow)"></div>
 <div class="heroShape parallax" data-speed="-24" style="width:150px;height:150px;left:4%;bottom:70px;background:var(--pink);transform:rotate(14deg)"></div>
 <div class="wrap">
-<div class="meta reveal"><span>New Year Wishing Studio</span><span>8 Wish Formats</span><span>31 Dec 2026</span></div>
+<div class="meta reveal"><span>New Year Wishing Studio</span><span>8 Wish Formats</span><span class="homeDate">31 Dec 2026</span></div>
 <h1 class="reveal">Happy<br><span class="outline">New Year</span><span class="serif" id="heroName">2027, your era.</span></h1>
 <div class="heroGrid">
 <div class="reveal left">
@@ -377,7 +383,7 @@ input,textarea,select{font-size:16px}textarea{font-size:27px}.formatChip{padding
 <button class="btn secondary" onclick="showView('creator')">Send This to Someone 💌</button>
 </div>
 </section>
-<footer><span>© 2027 New Year®</span><span>Designed loud. Wished proud.</span><span>31.12.2026</span></footer>
+<footer><span>© 2027 New Year®</span><span>Designed loud. Wished proud.</span><span class="footerDate">31.12.2026</span></footer>
 </main>
 
 <main id="detail" class="view"><div id="detailContent"></div></main>
@@ -411,7 +417,7 @@ input,textarea,select{font-size:16px}textarea{font-size:27px}.formatChip{padding
 </div>
 </div>
 <div class="postRight">
-<div class="postmark">31 DEC<br>★<br>2026</div>
+<div class="postmark"><span class="postmarkDate">31 DEC<br>★<br>2026</span></div>
 <div class="stamp"><div>✦</div>2027</div>
 <div class="address">
 <div id="addrTo">To: Someone Special</div>
@@ -487,7 +493,7 @@ function togglePromise(el){el.classList.toggle('done');promiseDone=document.quer
 function showView(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));window.scrollTo({top:0,behavior:'instant'});observeReveals();setTimeout(()=>document.querySelectorAll('.view.active .reveal').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight*1.15)el.classList.add('visible')}),650)}
 function stageHTML(p){
 const name=esc(receiverName),sender=esc(senderName),message=esc(personalMsg);
-if(p.id==='postcard')return `<div class="miniPostcard"><div class="miniGrid"><div class="miniLeft"><h3>Dear ${name},</h3><p>${message}</p><p style="text-align:right">— ${sender} ❤️</p></div><div class="miniRight"><div class="postmark">31 DEC<br>★<br>2026</div><div class="stamp"><div>✦</div>2027</div><div class="address"><div>To: ${name}</div><div>New Year Wishes Dept.</div><div>From: ${sender} ❤️</div></div></div></div></div>`;
+if(p.id==='postcard')return `<div class="miniPostcard"><div class="miniGrid"><div class="miniLeft"><h3>Dear ${name},</h3><p>${message}</p><p style="text-align:right">— ${sender} ❤️</p></div><div class="miniRight"><div class="postmark"><span class="postmarkDate">31 DEC<br>★<br>2026</span></div><div class="stamp"><div>✦</div>2027</div><div class="address"><div>To: ${name}</div><div>New Year Wishes Dept.</div><div>From: ${sender} ❤️</div></div></div></div></div>`;
 if(p.id==='letter')return `<div style="text-align:center"><div class="envelope" id="env"><div class="envBack"></div><div class="envLetter"><div style="font-size:11px;font-weight:700;letter-spacing:.25em">A LETTER FOR</div><div class="name">${name}</div><div style="font-family:Caveat,cursive;font-size:28px">open slowly, smile softly 💌</div></div><div class="envFront"></div><div class="flap"></div><button class="seal" onclick="openEnvelope()">❤️</button></div><div id="letterReveal" style="display:none;margin-top:70px"><article class="paperLetter"><h3>Dear ${name},</h3><p>${message}</p><p style="text-align:right">With lots of love,<br>${sender} ❤️</p></article></div><p style="margin-top:24px;font-weight:700;letter-spacing:.14em">TAP THE WAX SEAL TO OPEN</p></div>`;
 if(p.id==='scratch')return `<div class="scratch"><div class="scratchText">${name}, 2027 mein tumhari mehnat finally dikhegi — aur log bolenge, “bhai ne kar dikhaya!” 🔥</div><canvas id="scratchCanvas"></canvas></div>`;
 if(p.id==='constellation')return `<div class="constellation" id="constellation"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="16" y1="68" x2="34" y2="34"/><line x1="34" y1="34" x2="52" y2="58"/><line x1="52" y1="58" x2="70" y2="28"/><line x1="70" y1="28" x2="86" y2="62"/></svg><div class="memoryText" id="memoryText">Tap the first star ✨</div></div>`;
@@ -517,23 +523,24 @@ detailContent.innerHTML=`
 <div class="nextWish" onclick="openWish('${next.id}')"><div><small>Next Wish Format</small><h3>${next.title}</h3></div><div style="font-size:64px">↗</div></div>
 </section>
 <footer><span>New Year® 2027</span><span>${p.title}</span><span>I'm glad you were part of my 2026</span></footer>`;
-showView('detail');initInteractive(p.id);tick();celebrate();
+showView('detail');initInteractive(p.id);updatePostmarkDates();tick();celebrate();
 }
 function openEnvelope(){env.classList.add('open');startMusic();burst(innerWidth/2,innerHeight*.42,100);setTimeout(()=>{letterReveal.style.display='block';letterReveal.scrollIntoView({behavior:'smooth',block:'center'})},1250)}
 function makeWish(){const lines=['Your wish has been sent to the stars ⭐','2027 is quietly preparing something beautiful for you ✨','May every door you knock on this year open with happiness ❤️','This year, your hard work will finally be seen 🔥'];wishLine.textContent=lines[Math.floor(Math.random()*lines.length)];celebrate()}
+function initScratch(sc){if(!sc)return;const c=sc.getContext('2d');let down=false,done=false;const paint=()=>{const r=sc.getBoundingClientRect();if(!r.width||!r.height)return;sc.width=Math.round(r.width);sc.height=Math.round(r.height);const g=c.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#f59e0b');g.addColorStop(.45,'#fde68a');g.addColorStop(.72,'#ff9ecb');g.addColorStop(1,'#7c3aed');c.globalCompositeOperation='source-over';c.fillStyle=g;c.fillRect(0,0,r.width,r.height);c.fillStyle='#151310';c.font='900 34px Archivo';c.textAlign='center';c.fillText('SCRATCH HERE ✦',r.width/2,r.height/2);c.font='700 15px Space Grotesk';c.fillText('your 2027 fortune is inside',r.width/2,r.height/2+34)};requestAnimationFrame(paint);
+const scratch=e=>{if(!down||done)return;const r=sc.getBoundingClientRect(),x=(e.clientX-r.left)*(sc.width/r.width),y=(e.clientY-r.top)*(sc.height/r.height);c.globalCompositeOperation='destination-out';c.beginPath();c.arc(x,y,40,0,6.283);c.fill();if(Math.random()<.08){const data=c.getImageData(0,0,sc.width,sc.height).data;let clear=0,total=0;for(let i=3;i<data.length;i+=40){total++;if(data[i]<20)clear++}if(total&&clear/total>.38){done=true;sc.style.transition='.7s';sc.style.opacity='0';setTimeout(()=>sc.remove(),750);celebrate()}}};
+sc.addEventListener('pointerdown',e=>{down=true;sc.setPointerCapture&&sc.setPointerCapture(e.pointerId);scratch(e)});sc.addEventListener('pointermove',scratch);sc.addEventListener('pointerup',()=>down=false);sc.addEventListener('pointercancel',()=>down=false)}
 function initInteractive(id){
-if(id==='scratch'){const sc=$('scratchCanvas'),c=sc.getContext('2d');let down=false,done=false;const paint=()=>{const r=sc.getBoundingClientRect();sc.width=r.width;sc.height=r.height;const g=c.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#f59e0b');g.addColorStop(.45,'#fde68a');g.addColorStop(.72,'#ff9ecb');g.addColorStop(1,'#7c3aed');c.fillStyle=g;c.fillRect(0,0,r.width,r.height);c.fillStyle='#151310';c.font='900 34px Archivo';c.textAlign='center';c.fillText('SCRATCH HERE ✦',r.width/2,r.height/2);c.font='700 15px Space Grotesk';c.fillText('your 2027 fortune is inside',r.width/2,r.height/2+34)};paint();
-const scratch=e=>{if(!down)return;const r=sc.getBoundingClientRect();c.globalCompositeOperation='destination-out';c.beginPath();c.arc(e.clientX-r.left,e.clientY-r.top,38,0,6.283);c.fill();if(!done&&Math.random()<.07){const data=c.getImageData(0,0,sc.width,sc.height).data;let clear=0;for(let i=3;i<data.length;i+=40)if(data[i]<20)clear++;if(clear/(data.length/40)>.4){done=true;sc.style.transition='.7s';sc.style.opacity='0';setTimeout(()=>sc.remove(),750);celebrate()}}};
-sc.addEventListener('pointerdown',e=>{down=true;scratch(e)});sc.addEventListener('pointermove',scratch);addEventListener('pointerup',()=>down=false)}
+if(id==='scratch')initScratch($('scratchCanvas'));
 if(id==='constellation'){const memories=[{x:16,y:68,t:'Your smile made ordinary days feel lighter ✨'},{x:34,y:34,t:'Every conversation became a small celebration 💬'},{x:52,y:58,t:'You were present in moments that now feel like memories 🌙'},{x:70,y:28,t:'Your kindness stayed, even when nobody noticed ❤️'},{x:86,y:62,t:'2026 became better because you were in it ⭐'}];let found=0;memories.forEach((m,i)=>{const b=document.createElement('button');b.className='memoryStar';b.textContent='⭐';b.style.left=`calc(${m.x}% - 30px)`;b.style.top=`calc(${m.y}% - 30px)`;b.onclick=()=>{memoryText.textContent=m.t;const r=b.getBoundingClientRect();burst(r.left+30,r.top+30,55);if(!b.classList.contains('lit')){b.classList.add('lit');found++;if(found===5)celebrate()}};constellation.appendChild(b)})}
 }
 
 /* live creator preview */
 function previewHTML(p,name,sender,message){
 const n=esc(name||'Someone Special'),s=esc(sender||'Someone who cares'),m=esc(message||defaultMsg);
-if(p.id==='postcard')return `<div class="previewInner"><div class="miniPostcard"><div class="miniGrid"><div class="miniLeft"><h3>Dear ${n},</h3><p>${m}</p><p style="text-align:right">— ${s} ❤️</p></div><div class="miniRight"><div class="postmark">31 DEC<br>★<br>2026</div><div class="stamp"><div>✦</div>2027</div><div class="address"><div>To: ${n}</div><div>New Year Wishes Dept.</div><div>From: ${s} ❤️</div></div></div></div></div></div>`;
+if(p.id==='postcard')return `<div class="previewInner"><div class="miniPostcard"><div class="miniGrid"><div class="miniLeft"><h3>Dear ${n},</h3><p>${m}</p><p style="text-align:right">— ${s} ❤️</p></div><div class="miniRight"><div class="postmark"><span class="postmarkDate">31 DEC<br>★<br>2026</span></div><div class="stamp"><div>✦</div>2027</div><div class="address"><div>To: ${n}</div><div>New Year Wishes Dept.</div><div>From: ${s} ❤️</div></div></div></div></div></div>`;
 if(p.id==='letter')return `<div class="previewInner"><div class="envelope"><div class="envBack"></div><div class="envLetter"><div style="font-size:11px;font-weight:700;letter-spacing:.25em">A LETTER FOR</div><div class="name">${n}</div><div style="font-family:Caveat,cursive;font-size:28px">open slowly, smile softly 💌</div></div><div class="envFront"></div><div class="flap"></div><button class="seal" type="button" onclick="celebrate();toast('Receiver seal tap karega toh letter khulega 💌')">❤️</button></div><p class="previewMsg">Dear ${n}, ${m}<br>— ${s} ❤️</p></div>`;
-if(p.id==='scratch')return `<div class="previewInner"><div class="scratch"><div class="scratchText">${n}, 2027 mein tumhari mehnat finally dikhegi — aur log bolenge, “bhai ne kar dikhaya!” 🔥</div></div><p class="previewMsg">Receiver golden layer scratch karke ye fortune reveal karega.</p></div>`;
+if(p.id==='scratch')return `<div class="previewInner"><div class="scratch"><div class="scratchText">${n}, 2027 mein tumhari mehnat finally dikhegi — aur log bolenge, “bhai ne kar dikhaya!” 🔥</div><canvas id="previewScratchCanvas"></canvas></div><p class="previewMsg">Golden layer ko finger/mouse se scratch karke fortune reveal karo ✨</p></div>`;
 if(p.id==='constellation')return `<div class="previewInner"><div class="constellation"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="16" y1="68" x2="34" y2="34"/><line x1="34" y1="34" x2="52" y2="58"/><line x1="52" y1="58" x2="70" y2="28"/><line x1="70" y1="28" x2="86" y2="62"/></svg>${[[16,68],[34,34],[52,58],[70,28],[86,62]].map(x=>`<button class="memoryStar" type="button" onclick="burstAt(event)" style="left:calc(${x[0]}% - 30px);top:calc(${x[1]}% - 30px)">⭐</button>`).join('')}<div class="memoryText">Dear ${n}, tap five stars to unlock five reasons to smile ✨</div></div></div>`;
 if(p.id==='fireworks')return `<div class="previewInner"><div class="previewEmoji">🎆</div><div class="previewTitle">Happy<br>New Year</div><p class="previewMsg">Dear ${n}, ${m}<br>— ${s} ❤️</p><button class="btn" type="button" onclick="celebrate()">Launch Fireworks 🎆</button></div>`;
 if(p.id==='polaroid')return `<div class="previewInner"><div class="polaroids">${[['😂','#fff7d6','The laughs we will never forget'],['❤️','#ffe4ef','The people who stayed'],['🌱','#dcfce7','The growth nobody saw'],['🚀','#dbeafe','The dreams 2027 will grow']].map(x=>`<article class="polaroid" onclick="burstAt(event)"><div class="photo" style="background:${x[1]}">${x[0]}</div><p>${x[2]}</p></article>`).join('')}</div><p class="previewMsg">For ${n}, with love from ${s} ❤️</p></div>`;
@@ -546,7 +553,7 @@ const p=formats.find(x=>x.id===selectedFormat)||formats[0];
 previewFormatName.textContent=p.title;
 previewStage.style.background=p.bg;
 previewStage.style.color=p.fg;
-previewStage.innerHTML=`<div class="bgWord">${p.word}</div>`+previewHTML(p,theirNameEl.value.trim(),yourNameEl.value.trim(),messageEl.value.trim());
+previewStage.innerHTML=`<div class="bgWord">${p.word}</div>`+previewHTML(p,theirNameEl.value.trim(),yourNameEl.value.trim(),messageEl.value.trim());updatePostmarkDates();if(p.id==='scratch')initScratch(document.getElementById('previewScratchCanvas'));
 }
 /* creator + sharing */
 let selectedFormat=fmt,generated='';
@@ -556,9 +563,12 @@ formatChips.addEventListener('click',e=>{const b=e.target.closest('[data-format]
 updatePreview();
 wishForm.addEventListener('submit',e=>{e.preventDefault();const a=yourNameEl.value.trim(),b=theirNameEl.value.trim(),m=messageEl.value.trim();if(!a||!b)return toast('Dono naam likho bhai 💌');const url=new URL(location.href);url.search='';url.searchParams.set('to',b);url.searchParams.set('from',a);if(m)url.searchParams.set('msg',m);url.searchParams.set('format',selectedFormat);generated=url.toString();addrTo.textContent=`To: ${b}`;addrFrom.textContent=`From: ${a} ❤️`;result.innerHTML=`Your <b>${formats.find(x=>x.id===selectedFormat).title}</b> for <b>${esc(b)}</b> is ready 💌<br><br>${generated}`;result.style.display='block';shareRow.style.display='flex';celebrate();result.scrollIntoView({behavior:'smooth',block:'center'})});
 async function copyGenerated(){if(!generated)return;await navigator.clipboard.writeText(generated);toast('Link copied! Ab kahin bhi bhej do 💌')}
-async function nativeShare(){if(!generated)return;const data={title:'Happy New Year 2027 ✨',text:'I made a personalised New Year wish for you 💌',url:generated};if(navigator.share){try{await navigator.share(data)}catch(e){}}else copyGenerated()}
-function shareTo(platform){if(!generated)return;const text=encodeURIComponent('I made a personalised New Year wish for you 💌✨'),url=encodeURIComponent(generated);const links={whatsapp:`https://wa.me/?text=${text}%20${url}`,telegram:`https://t.me/share/url?url=${url}&text=${text}`,x:`https://twitter.com/intent/tweet?text=${text}&url=${url}`,facebook:`https://www.facebook.com/sharer/sharer.php?u=${url}`};window.open(links[platform],'_blank','noopener')}
+async function nativeShare(){if(!generated)return;const data={title:'Happy New Year 2027 ✨',text:'✨🎆 Happy New Year! 🎆✨\n💌 Here is my wish for this prosperous New Year 🌟🍀\n👉 Open your surprise wish:',url:generated};if(navigator.share){try{await navigator.share(data)}catch(e){}}else copyGenerated()}
+function shareTo(platform){if(!generated)return;const shareText='✨🎆 Happy New Year! 🎆✨\n💌 Here is my wish for this prosperous New Year 🌟🍀\n👉 Open your surprise wish:\n'+generated;const text=encodeURIComponent(shareText),url=encodeURIComponent(generated),plainText=encodeURIComponent('✨🎆 Happy New Year! 🎆✨\n💌 Here is my wish for this prosperous New Year 🌟🍀\n👉 Open your surprise wish:');const links={whatsapp:`https://wa.me/?text=${text}`,telegram:`https://t.me/share/url?url=${url}&text=${plainText}`,x:`https://twitter.com/intent/tweet?text=${plainText}&url=${url}`,facebook:`https://www.facebook.com/sharer/sharer.php?u=${url}`};window.open(links[platform],'_blank','noopener')}
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000)}
+/* dynamic postmark date */
+function updatePostmarkDates(){const now=new Date(),months=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];document.querySelectorAll('.postmarkDate').forEach(el=>el.innerHTML=`${now.getDate()} ${months[now.getMonth()]}<br>★<br>${now.getFullYear()}`);document.querySelectorAll('.homeDate').forEach(el=>el.textContent=`${now.getDate()} ${months[now.getMonth()].charAt(0)+months[now.getMonth()].slice(1).toLowerCase()} ${now.getFullYear()}`);document.querySelectorAll('.footerDate').forEach(el=>el.textContent=`${String(now.getDate()).padStart(2,'0')}.${String(now.getMonth()+1).padStart(2,'0')}.${now.getFullYear()}`)}
+updatePostmarkDates();setInterval(updatePostmarkDates,60000);
 /* countdown */
 const pad=n=>String(n).padStart(2,'0');
 function tick(){const now=new Date();let target=new Date(now.getFullYear()+1,0,1);if(now.getMonth()===0&&now.getDate()===1)target=new Date(now.getFullYear(),0,1);const diff=Math.max(0,target-now),vals={d:pad(Math.floor(diff/864e5)),h:pad(Math.floor(diff/36e5)%24),m:pad(Math.floor(diff/6e4)%60),s:pad(Math.floor(diff/1e3)%60)};document.querySelectorAll('[data-count]').forEach(el=>el.textContent=vals[el.dataset.count])}
