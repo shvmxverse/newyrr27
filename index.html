@@ -208,6 +208,60 @@ input:focus,textarea:focus,select:focus{border-color:var(--red)}
 .musicBtn{color:var(--ink);position:fixed;right:18px;bottom:18px;z-index:65;border:2px solid var(--ink);border-radius:999px;background:var(--yellow);padding:12px 17px;font-weight:900;cursor:pointer;box-shadow:5px 6px 0 var(--ink)}
 @media(max-width:980px){.heroGrid,.detailGrid,.studioGrid,.postcardGrid{grid-template-columns:1fr}.memoryRail,.promiseGrid{grid-template-columns:1fr 1fr}.detailMeta{grid-template-columns:1fr 1fr}.postLeft{border-right:0;border-bottom:2px dashed #15131077}.postRight{min-height:450px}.studioArt{min-height:500px}}
 @media(max-width:600px){nav a:nth-child(2){display:none}.memoryRail,.promiseGrid{grid-template-columns:1fr}.count{grid-template-columns:repeat(4,1fr)}.cd{padding:13px 3px}.sectionHead{display:block}.formatRow{grid-template-columns:48px 1fr}.formatRow span:last-child{display:none}.miniGrid{grid-template-columns:1fr}.miniLeft{border-right:0;border-bottom:2px dashed #15131077}.miniRight{min-height:360px}.ticket{grid-template-columns:1fr}.ticketStub{border-left:0;border-top:2px dashed var(--ink)}.stage{min-height:560px;padding:22px 16px}.bigCountdown{grid-template-columns:repeat(4,1fr)}footer{display:block;line-height:2}}
+
+@media(max-width:650px){
+.topbar{mix-blend-mode:normal;background:rgba(244,239,230,.94);backdrop-filter:blur(14px);color:var(--ink);border-bottom:2px solid var(--ink);padding:12px 16px}
+.logo{font-size:19px}nav{gap:14px;font-size:10px}nav a:after{background:var(--ink)}
+.hero{padding-top:112px}.detailHero,.creatorHero{padding-top:112px}
+.meta{flex-wrap:wrap;line-height:1.5}
+.previewHead h2{font-size:54px}.previewHead p{margin-top:14px}
+.previewStage{padding:16px 12px;box-shadow:8px 10px 0 var(--ink)}
+.postcard,.miniPostcard{transform:none;box-shadow:8px 10px 0 var(--ink)}
+.postcard:hover,.miniPostcard:hover{transform:none}
+.postRight,.miniRight{min-height:470px;padding:190px 24px 34px}
+.stamp{right:18px;top:18px;width:96px;height:118px}.stamp div{height:76px;font-size:42px}
+.postmark{right:104px;top:28px;width:104px;height:104px}
+.address{left:24px;right:24px;bottom:30px;font-size:29px;line-height:1.45}
+.miniLeft{padding:30px 24px}.miniLeft p{font-size:29px}
+.stage{box-shadow:8px 10px 0 var(--ink)}
+footer{display:flex;flex-wrap:wrap;gap:8px 18px;line-height:1.5;padding-bottom:92px}
+.musicBtn{right:12px;bottom:12px;padding:10px 14px}
+}
+
+
+@media(max-width:650px){
+html,body{overflow-x:clip;width:100%}
+.wrap{padding-left:16px;padding-right:16px}
+#loader{padding:20px}.load{width:100%}.load .big{font-size:13.5vw;letter-spacing:-.06em;white-space:nowrap}.load p{letter-spacing:.24em}.loadBar{width:min(230px,72vw)}
+h1{font-size:16.5vw}.detailHero h1,.creatorHero h1{font-size:15vw}.introCard h1{font-size:15vw}
+.sectionHead{padding:48px 0 22px}.sectionHead h2{font-size:13vw}.previewHead h2{font-size:13vw}
+.heroGrid{gap:30px}.heroGrid p{font-size:21px}.btnRow{gap:10px}.btn{padding:13px 19px;max-width:100%}
+.count .cd b{font-size:29px}.badge{width:122px;height:122px}
+.carousel{padding-left:16px;padding-right:16px;gap:16px}.wishCard{flex-basis:86vw}.art{height:340px}.art .big{left:18px;bottom:58px;font-size:17vw}.art .emoji{right:18px;font-size:58px}.cardInfo{padding:18px}.cardInfo h3{font-size:31px}
+.track span{font-size:19px;padding:12px 18px}
+.memory,.promise{min-height:0;padding:24px}.memory .icon{font-size:58px;margin:34px 0 18px}.promise h3{margin-top:34px}
+.studioArt{min-height:430px}.studioArt .face{font-size:46vw}.studioArt .caption{left:14px;right:14px;bottom:14px;font-size:27px;text-align:center}
+.bio{padding:28px 22px}.bio h2{font-size:12vw}.bio p{font-size:17px}
+.formatRow{gap:12px;padding:19px 2px}.formatRow b{font-size:8vw}.discipline{padding:11px 15px}
+.final{padding:72px 0 92px}.final .heart{font-size:72px}.final .line{font-size:11.5vw}
+.detailMeta{grid-template-columns:1fr 1fr}.detailMeta div{padding:15px}.detailMeta b{font-size:16px;word-break:break-word}
+.stage{min-height:520px;padding:20px 12px;margin:32px 0}.stage .bgWord,.previewStage .bgWord{left:12px;font-size:24vw}
+.panel{padding:26px 20px}.panel h3{font-size:11vw}.nextWish h3{font-size:12vw}.nextWish>div:last-child{font-size:42px!important}
+.miniLeft h3,.paperLetter h3{font-size:13vw}.miniLeft p,.paperLetter p{font-size:28px}
+.envelope{width:94vw;height:360px;min-height:320px}.seal{width:76px;height:76px;font-size:31px}
+.scratch{height:390px;padding:24px}.scratchText{font-size:34px}
+.constellation{height:470px}.memoryStar{width:52px;height:52px;font-size:22px}.memoryText{font-size:25px;bottom:16px;padding:13px 15px}
+.polaroid{width:min(250px,82vw)}.polaroid .photo{height:220px;font-size:82px}
+.ticketMain{padding:28px 22px}.ticketMain h3{font-size:13vw}.ticketStub{font-size:28px;padding:22px}
+.orb{width:185px;height:185px;font-size:76px}.bigCountdown{gap:7px}.bigCountdown .cd b{font-size:24px}
+.postLeft{padding:32px 22px}.postLeft h2{font-size:14vw}.postLeft>p{font-size:28px}
+input,textarea,select{font-size:16px}textarea{font-size:27px}.formatChip{padding:8px 11px;font-size:14px}
+.result{font-size:14px;padding:14px}.shareBtn{padding:10px 13px}
+.previewTitle{font-size:15vw}.previewMsg{font-size:29px}.previewEmoji{font-size:104px}
+#receiverIntro{padding:18px 14px}.introCard p{font-size:19px}
+.toast{width:calc(100vw - 28px);text-align:center;border-radius:22px}
+}
+
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
